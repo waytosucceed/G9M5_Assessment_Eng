@@ -1,0 +1,217 @@
+{
+  "heading": "Assessment",
+  "topics": [
+    
+  {
+    "heading": "Future Tense Part 1 & 2",
+    "questions": [
+      {
+        "questionNo": 1,
+        "story": "Paragraph 1 <br>Leading researchers at MIT and Stanford, alongside UNESCO's Global Education Coalition, have studied the integration of artificial intelligence in classrooms across forty-two countries. Their findings are consistent and unambiguous: AI-assisted learning environments significantly improve both engagement and academic outcomes, particularly among students with limited access to quality education.<br><br>Paragraph 2 <br>Think of a child in a remote village, sitting alone with a textbook she cannot understand, with no teacher to ask and no way forward. AI does not replace that teacher — but for that child, at that moment, it may be the only voice that answers.<br><br>Paragraph 3 <br>A 2023 study by the World Economic Forum found that students who used AI-assisted learning tools for at least thirty minutes daily improved their performance in core subjects by an average of twenty-two per cent within one academic year. The data is not ambiguous — the impact is measurable and significant.<br><br>Paragraph 4 <br>Every student learns differently. Some grasp concepts immediately, while others need the same idea explained five different ways before it settles. Traditional classrooms, built for thirty students at once, cannot always accommodate this. AI can. Not because it is smarter than a teacher, but because it is infinitely patient.<br><br>Paragraph 5 <br>Dr Priya Nair, Director of Educational Innovation at the University of Melbourne and advisor to three national governments, has stated that AI in education is not a question of whether, but of when and how. Her decade of research across diverse school systems consistently points to the same conclusion.<br><br>Paragraph 6 <br>Within a decade, AI will personalise every student's learning path based on their individual pace. Millions of students will be learning through adaptive platforms that respond in real time. By 2035, AI will have transformed how assessments are designed and delivered. By then, researchers will have been studying its global impact for over twenty years. The gap between access and opportunity will finally begin to close.",
+        "question": "Which sentence correctly uses the future perfect tense?",
+        "options": [
+          { "text": "By 2035, AI will have transform how assessments are designed and delivered." },
+          { "text": "By 2035, AI will have transformed how assessments are designed and delivered." },
+          { "text": "By 2035, AI will have been transform how assessments are designed and delivered." },
+          { "text": "By 2035, AI will have transforming how assessments are designed and delivered." }
+        ],
+        "answer": 1
+      },
+      {
+        "questionNo": 2,
+                "story": "Paragraph 1 <br>Leading researchers at MIT and Stanford, alongside UNESCO's Global Education Coalition, have studied the integration of artificial intelligence in classrooms across forty-two countries. Their findings are consistent and unambiguous: AI-assisted learning environments significantly improve both engagement and academic outcomes, particularly among students with limited access to quality education.<br><br>Paragraph 2 <br>Think of a child in a remote village, sitting alone with a textbook she cannot understand, with no teacher to ask and no way forward. AI does not replace that teacher — but for that child, at that moment, it may be the only voice that answers.<br><br>Paragraph 3 <br>A 2023 study by the World Economic Forum found that students who used AI-assisted learning tools for at least thirty minutes daily improved their performance in core subjects by an average of twenty-two per cent within one academic year. The data is not ambiguous — the impact is measurable and significant.<br><br>Paragraph 4 <br>Every student learns differently. Some grasp concepts immediately, while others need the same idea explained five different ways before it settles. Traditional classrooms, built for thirty students at once, cannot always accommodate this. AI can. Not because it is smarter than a teacher, but because it is infinitely patient.<br><br>Paragraph 5 <br>Dr Priya Nair, Director of Educational Innovation at the University of Melbourne and advisor to three national governments, has stated that AI in education is not a question of whether, but of when and how. Her decade of research across diverse school systems consistently points to the same conclusion.<br><br>Paragraph 6 <br>Within a decade, AI will personalise every student's learning path based on their individual pace. Millions of students will be learning through adaptive platforms that respond in real time. By 2035, AI will have transformed how assessments are designed and delivered. By then, researchers will have been studying its global impact for over twenty years. The gap between access and opportunity will finally begin to close.",
+
+        "question": "Fill in the blank:<br><i>\"By 2035, the gap between access and opportunity ______ finally begin to close.\"</i>",
+        "options": [
+          { "text": "will" },
+          { "text": "will have" },
+          { "text": "will have been" },
+          { "text": "had" }
+        ],
+        "answer": 0
+      },
+      {
+        "questionNo": 3,
+        "story": "Paragraph 1 <br>Leading researchers at MIT and Stanford, alongside UNESCO's Global Education Coalition, have studied the integration of artificial intelligence in classrooms across forty-two countries. Their findings are consistent and unambiguous: AI-assisted learning environments significantly improve both engagement and academic outcomes, particularly among students with limited access to quality education.<br><br>Paragraph 2 <br>Think of a child in a remote village, sitting alone with a textbook she cannot understand, with no teacher to ask and no way forward. AI does not replace that teacher — but for that child, at that moment, it may be the only voice that answers.<br><br>Paragraph 3 <br>A 2023 study by the World Economic Forum found that students who used AI-assisted learning tools for at least thirty minutes daily improved their performance in core subjects by an average of twenty-two per cent within one academic year. The data is not ambiguous — the impact is measurable and significant.<br><br>Paragraph 4 <br>Every student learns differently. Some grasp concepts immediately, while others need the same idea explained five different ways before it settles. Traditional classrooms, built for thirty students at once, cannot always accommodate this. AI can. Not because it is smarter than a teacher, but because it is infinitely patient.<br><br>Paragraph 5 <br>Dr Priya Nair, Director of Educational Innovation at the University of Melbourne and advisor to three national governments, has stated that AI in education is not a question of whether, but of when and how. Her decade of research across diverse school systems consistently points to the same conclusion.<br><br>Paragraph 6 <br>Within a decade, AI will personalise every student's learning path based on their individual pace. Millions of students will be learning through adaptive platforms that respond in real time. By 2035, AI will have transformed how assessments are designed and delivered. By then, researchers will have been studying its global impact for over twenty years. The gap between access and opportunity will finally begin to close.",
+        "question": "Which sentence correctly uses the future perfect continuous tense?",
+        "options": [
+          { "text": "AI will personalise every student's learning path based on their individual pace." },
+          { "text": "By 2035, AI will have transformed how assessments are designed and delivered." },
+          { "text": "Millions of students will be learning through adaptive platforms that respond in real time." },
+          { "text": "By then, researchers will have been studying its global impact for over twenty years." }
+        ],
+        "answer": 3
+      }
+    ]
+  },
+  {
+    "heading": "Miscellaneous Tenses",
+    "questions": [
+      {
+        "questionNo": 4,
+        "story": "Paragraph 1 <br>Leading researchers at MIT and Stanford, alongside UNESCO's Global Education Coalition, have studied the integration of artificial intelligence in classrooms across forty-two countries. Their findings are consistent and unambiguous: AI-assisted learning environments significantly improve both engagement and academic outcomes, particularly among students with limited access to quality education.<br><br>Paragraph 2 <br>Think of a child in a remote village, sitting alone with a textbook she cannot understand, with no teacher to ask and no way forward. AI does not replace that teacher — but for that child, at that moment, it may be the only voice that answers.<br><br>Paragraph 3 <br>A 2023 study by the World Economic Forum found that students who used AI-assisted learning tools for at least thirty minutes daily improved their performance in core subjects by an average of twenty-two per cent within one academic year. The data is not ambiguous — the impact is measurable and significant.<br><br>Paragraph 4 <br>Every student learns differently. Some grasp concepts immediately, while others need the same idea explained five different ways before it settles. Traditional classrooms, built for thirty students at once, cannot always accommodate this. AI can. Not because it is smarter than a teacher, but because it is infinitely patient.<br><br>Paragraph 5 <br>Dr Priya Nair, Director of Educational Innovation at the University of Melbourne and advisor to three national governments, has stated that AI in education is not a question of whether, but of when and how. Her decade of research across diverse school systems consistently points to the same conclusion.<br><br>Paragraph 6 <br>Within a decade, AI will personalise every student's learning path based on their individual pace. Millions of students will be learning through adaptive platforms that respond in real time. By 2035, AI will have transformed how assessments are designed and delivered. By then, researchers will have been studying its global impact for over twenty years. The gap between access and opportunity will finally begin to close.",
+        "question": "Which option correctly transforms the following sentence into simple past?<br><i>\"Their findings are consistent and unambiguous.\"</i>",
+        "options": [
+          { "text": "Their findings were consistent and unambiguous." },
+          { "text": "Their findings was consistent and unambiguous." },
+          { "text": "Their findings are being consistent and unambiguous." },
+          { "text": "Their findings had consistent and unambiguous." }
+        ],
+        "answer": 0
+      },
+      {
+        "questionNo": 5,
+        "story": "Paragraph 1 <br>Leading researchers at MIT and Stanford, alongside UNESCO's Global Education Coalition, have studied the integration of artificial intelligence in classrooms across forty-two countries. Their findings are consistent and unambiguous: AI-assisted learning environments significantly improve both engagement and academic outcomes, particularly among students with limited access to quality education.<br><br>Paragraph 2 <br>Think of a child in a remote village, sitting alone with a textbook she cannot understand, with no teacher to ask and no way forward. AI does not replace that teacher — but for that child, at that moment, it may be the only voice that answers.<br><br>Paragraph 3 <br>A 2023 study by the World Economic Forum found that students who used AI-assisted learning tools for at least thirty minutes daily improved their performance in core subjects by an average of twenty-two per cent within one academic year. The data is not ambiguous — the impact is measurable and significant.<br><br>Paragraph 4 <br>Every student learns differently. Some grasp concepts immediately, while others need the same idea explained five different ways before it settles. Traditional classrooms, built for thirty students at once, cannot always accommodate this. AI can. Not because it is smarter than a teacher, but because it is infinitely patient.<br><br>Paragraph 5 <br>Dr Priya Nair, Director of Educational Innovation at the University of Melbourne and advisor to three national governments, has stated that AI in education is not a question of whether, but of when and how. Her decade of research across diverse school systems consistently points to the same conclusion.<br><br>Paragraph 6 <br>Within a decade, AI will personalise every student's learning path based on their individual pace. Millions of students will be learning through adaptive platforms that respond in real time. By 2035, AI will have transformed how assessments are designed and delivered. By then, researchers will have been studying its global impact for over twenty years. The gap between access and opportunity will finally begin to close.",
+        "question": "A teacher wrote the following sentence on the board:<br><i>\"She understands English.\"</i><br>He then asked four students to transform it into the past. (ANY PAST TENSE FORM)<br><br>Amir: \"She had understood English.\"<br>Sara: \"She understood English.\"<br>Lena: \"She has understood English.\"<br>Omar: \"She did understand English.\"<br><br>Who answered incorrectly?",
+        "options": [
+          { "text": "Amir" },
+          { "text": "Sara" },
+          { "text": "Lena" },
+          { "text": "Omar" }
+        ],
+        "answer": 2
+      },
+      {
+        "questionNo": 6,
+        "story": "Paragraph 1 <br>Leading researchers at MIT and Stanford, alongside UNESCO's Global Education Coalition, have studied the integration of artificial intelligence in classrooms across forty-two countries. Their findings are consistent and unambiguous: AI-assisted learning environments significantly improve both engagement and academic outcomes, particularly among students with limited access to quality education.<br><br>Paragraph 2 <br>Think of a child in a remote village, sitting alone with a textbook she cannot understand, with no teacher to ask and no way forward. AI does not replace that teacher — but for that child, at that moment, it may be the only voice that answers.<br><br>Paragraph 3 <br>A 2023 study by the World Economic Forum found that students who used AI-assisted learning tools for at least thirty minutes daily improved their performance in core subjects by an average of twenty-two per cent within one academic year. The data is not ambiguous — the impact is measurable and significant.<br><br>Paragraph 4 <br>Every student learns differently. Some grasp concepts immediately, while others need the same idea explained five different ways before it settles. Traditional classrooms, built for thirty students at once, cannot always accommodate this. AI can. Not because it is smarter than a teacher, but because it is infinitely patient.<br><br>Paragraph 5 <br>Dr Priya Nair, Director of Educational Innovation at the University of Melbourne and advisor to three national governments, has stated that AI in education is not a question of whether, but of when and how. Her decade of research across diverse school systems consistently points to the same conclusion.<br><br>Paragraph 6 <br>Within a decade, AI will personalise every student's learning path based on their individual pace. Millions of students will be learning through adaptive platforms that respond in real time. By 2035, AI will have transformed how assessments are designed and delivered. By then, researchers will have been studying its global impact for over twenty years. The gap between access and opportunity will finally begin to close.",
+        "question": "Which option correctly transforms the following sentence into future perfect continuous?<br><i>\"Researchers study AI’s global impact.\"</i>",
+        "options": [
+          { "text": "Researchers will study AI’s global impact." },
+          { "text": "Researchers will have studied AI’s global impact." },
+          { "text": "Researchers will have been studying AI’s global impact." },
+          { "text": "Researchers will be studying AI’s global impact." }
+        ],
+        "answer": 2
+      }
+    ]
+  },
+  {
+    "heading": "Prepositions",
+    "questions": [
+      {
+        "questionNo": 7,
+        "story": "Paragraph 1 <br>Leading researchers at MIT and Stanford, alongside UNESCO's Global Education Coalition, have studied the integration of artificial intelligence in classrooms across forty-two countries. Their findings are consistent and unambiguous: AI-assisted learning environments significantly improve both engagement and academic outcomes, particularly among students with limited access to quality education.<br><br>Paragraph 2 <br>Think of a child in a remote village, sitting alone with a textbook she cannot understand, with no teacher to ask and no way forward. AI does not replace that teacher — but for that child, at that moment, it may be the only voice that answers.<br><br>Paragraph 3 <br>A 2023 study by the World Economic Forum found that students who used AI-assisted learning tools for at least thirty minutes daily improved their performance in core subjects by an average of twenty-two per cent within one academic year. The data is not ambiguous — the impact is measurable and significant.<br><br>Paragraph 4 <br>Every student learns differently. Some grasp concepts immediately, while others need the same idea explained five different ways before it settles. Traditional classrooms, built for thirty students at once, cannot always accommodate this. AI can. Not because it is smarter than a teacher, but because it is infinitely patient.<br><br>Paragraph 5 <br>Dr Priya Nair, Director of Educational Innovation at the University of Melbourne and advisor to three national governments, has stated that AI in education is not a question of whether, but of when and how. Her decade of research across diverse school systems consistently points to the same conclusion.<br><br>Paragraph 6 <br>Within a decade, AI will personalise every student's learning path based on their individual pace. Millions of students will be learning through adaptive platforms that respond in real time. By 2035, AI will have transformed how assessments are designed and delivered. By then, researchers will have been studying its global impact for over twenty years. The gap between access and opportunity will finally begin to close.",
+        "question": "Identify the function of the underlined prepositional phrase:<br><i>\"Leading researchers at MIT and Stanford have studied the integration of artificial intelligence <u>in classrooms across forty-two countries.\"</u></i>",
+        "options": [
+          { "text": "Adjectival phrase" },
+          { "text": "Adverbial phrase" },
+          { "text": "Nominal phrase" },
+          { "text": "Verb phrase" }
+        ],
+        "answer": 1
+      },
+      {
+        "questionNo": 8,
+        "story": "Paragraph 1 <br>Leading researchers at MIT and Stanford, alongside UNESCO's Global Education Coalition, have studied the integration of artificial intelligence in classrooms across forty-two countries. Their findings are consistent and unambiguous: AI-assisted learning environments significantly improve both engagement and academic outcomes, particularly among students with limited access to quality education.<br><br>Paragraph 2 <br>Think of a child in a remote village, sitting alone with a textbook she cannot understand, with no teacher to ask and no way forward. AI does not replace that teacher — but for that child, at that moment, it may be the only voice that answers.<br><br>Paragraph 3 <br>A 2023 study by the World Economic Forum found that students who used AI-assisted learning tools for at least thirty minutes daily improved their performance in core subjects by an average of twenty-two per cent within one academic year. The data is not ambiguous — the impact is measurable and significant.<br><br>Paragraph 4 <br>Every student learns differently. Some grasp concepts immediately, while others need the same idea explained five different ways before it settles. Traditional classrooms, built for thirty students at once, cannot always accommodate this. AI can. Not because it is smarter than a teacher, but because it is infinitely patient.<br><br>Paragraph 5 <br>Dr Priya Nair, Director of Educational Innovation at the University of Melbourne and advisor to three national governments, has stated that AI in education is not a question of whether, but of when and how. Her decade of research across diverse school systems consistently points to the same conclusion.<br><br>Paragraph 6 <br>Within a decade, AI will personalise every student's learning path based on their individual pace. Millions of students will be learning through adaptive platforms that respond in real time. By 2035, AI will have transformed how assessments are designed and delivered. By then, researchers will have been studying its global impact for over twenty years. The gap between access and opportunity will finally begin to close.",
+        "question": "Identify the underlined word in the sentence:<br><i>Her decade of research <u>across</u> diverse school systems consistently points to the same conclusion.</i>",
+        "options": [
+          { "text": "Conjunction" },
+          { "text": "Adverb" },
+          { "text": "Preposition" },
+          { "text": "Interjection" }
+        ],
+        "answer": 2
+      },
+      {
+        "questionNo": 9,
+        "story": "Paragraph 1 <br>Leading researchers at MIT and Stanford, alongside UNESCO's Global Education Coalition, have studied the integration of artificial intelligence in classrooms across forty-two countries. Their findings are consistent and unambiguous: AI-assisted learning environments significantly improve both engagement and academic outcomes, particularly among students with limited access to quality education.<br><br>Paragraph 2 <br>Think of a child in a remote village, sitting alone with a textbook she cannot understand, with no teacher to ask and no way forward. AI does not replace that teacher — but for that child, at that moment, it may be the only voice that answers.<br><br>Paragraph 3 <br>A 2023 study by the World Economic Forum found that students who used AI-assisted learning tools for at least thirty minutes daily improved their performance in core subjects by an average of twenty-two per cent within one academic year. The data is not ambiguous — the impact is measurable and significant.<br><br>Paragraph 4 <br>Every student learns differently. Some grasp concepts immediately, while others need the same idea explained five different ways before it settles. Traditional classrooms, built for thirty students at once, cannot always accommodate this. AI can. Not because it is smarter than a teacher, but because it is infinitely patient.<br><br>Paragraph 5 <br>Dr Priya Nair, Director of Educational Innovation at the University of Melbourne and advisor to three national governments, has stated that AI in education is not a question of whether, but of when and how. Her decade of research across diverse school systems consistently points to the same conclusion.<br><br>Paragraph 6 <br>Within a decade, AI will personalise every student's learning path based on their individual pace. Millions of students will be learning through adaptive platforms that respond in real time. By 2035, AI will have transformed how assessments are designed and delivered. By then, researchers will have been studying its global impact for over twenty years. The gap between access and opportunity will finally begin to close.",
+        "question": "Identify the type of preposition in the underlined word:<br><i>\"Dr Priya Nair is the Director of Educational Innovation <u>at</u> the University of Melbourne.\"</i>",
+        "options": [
+          { "text": "Preposition of Time" },
+          { "text": "Preposition of Place" },
+          { "text": "Preposition of Direction" },
+          { "text": "Preposition of Manner" }
+        ],
+        "answer": 1
+      }
+    ]
+  },
+  {
+    "heading": "Conjunctions",
+    "questions": [
+      {
+        "questionNo": 10,
+        "story": "Paragraph 1 <br>Leading researchers at MIT and Stanford, alongside UNESCO's Global Education Coalition, have studied the integration of artificial intelligence in classrooms across forty-two countries. Their findings are consistent and unambiguous: AI-assisted learning environments significantly improve both engagement and academic outcomes, particularly among students with limited access to quality education.<br><br>Paragraph 2 <br>Think of a child in a remote village, sitting alone with a textbook she cannot understand, with no teacher to ask and no way forward. AI does not replace that teacher — but for that child, at that moment, it may be the only voice that answers.<br><br>Paragraph 3 <br>A 2023 study by the World Economic Forum found that students who used AI-assisted learning tools for at least thirty minutes daily improved their performance in core subjects by an average of twenty-two per cent within one academic year. The data is not ambiguous — the impact is measurable and significant.<br><br>Paragraph 4 <br>Every student learns differently. Some grasp concepts immediately, while others need the same idea explained five different ways before it settles. Traditional classrooms, built for thirty students at once, cannot always accommodate this. AI can. Not because it is smarter than a teacher, but because it is infinitely patient.<br><br>Paragraph 5 <br>Dr Priya Nair, Director of Educational Innovation at the University of Melbourne and advisor to three national governments, has stated that AI in education is not a question of whether, but of when and how. Her decade of research across diverse school systems consistently points to the same conclusion.<br><br>Paragraph 6 <br>Within a decade, AI will personalise every student's learning path based on their individual pace. Millions of students will be learning through adaptive platforms that respond in real time. By 2035, AI will have transformed how assessments are designed and delivered. By then, researchers will have been studying its global impact for over twenty years. The gap between access and opportunity will finally begin to close.",
+        "question": "Choose the option that correctly completes the sentence using a coordinating conjunction that shows contrast:<br><i>\"AI does not replace that teacher, ______ for that child, at that moment, it may be the only voice that answers.\"</i>",
+        "options": [
+          { "text": "so" },
+          { "text": "and" },
+          { "text": "but" },
+          { "text": "for" }
+        ],
+        "answer": 2
+      },
+      {
+        "questionNo": 11,
+        "story": "Paragraph 1 <br>Leading researchers at MIT and Stanford, alongside UNESCO's Global Education Coalition, have studied the integration of artificial intelligence in classrooms across forty-two countries. Their findings are consistent and unambiguous: AI-assisted learning environments significantly improve both engagement and academic outcomes, particularly among students with limited access to quality education.<br><br>Paragraph 2 <br>Think of a child in a remote village, sitting alone with a textbook she cannot understand, with no teacher to ask and no way forward. AI does not replace that teacher — but for that child, at that moment, it may be the only voice that answers.<br><br>Paragraph 3 <br>A 2023 study by the World Economic Forum found that students who used AI-assisted learning tools for at least thirty minutes daily improved their performance in core subjects by an average of twenty-two per cent within one academic year. The data is not ambiguous — the impact is measurable and significant.<br><br>Paragraph 4 <br>Every student learns differently. Some grasp concepts immediately, while others need the same idea explained five different ways before it settles. Traditional classrooms, built for thirty students at once, cannot always accommodate this. AI can. Not because it is smarter than a teacher, but because it is infinitely patient.<br><br>Paragraph 5 <br>Dr Priya Nair, Director of Educational Innovation at the University of Melbourne and advisor to three national governments, has stated that AI in education is not a question of whether, but of when and how. Her decade of research across diverse school systems consistently points to the same conclusion.<br><br>Paragraph 6 <br>Within a decade, AI will personalise every student's learning path based on their individual pace. Millions of students will be learning through adaptive platforms that respond in real time. By 2035, AI will have transformed how assessments are designed and delivered. By then, researchers will have been studying its global impact for over twenty years. The gap between access and opportunity will finally begin to close.",
+        "question": "Identify the subordinating conjunction in the following sentence:<br><i>\"Students who used AI-assisted learning tools for at least thirty minutes daily improved their performance in core subjects within one academic year.\"</i>",
+        "options": [
+          { "text": "who" },
+          { "text": "for" },
+          { "text": "within" },
+          { "text": "daily" }
+        ],
+        "answer": 0
+      },
+      {
+        "questionNo": 12,
+        "story": "Paragraph 1 <br>Leading researchers at MIT and Stanford, alongside UNESCO's Global Education Coalition, have studied the integration of artificial intelligence in classrooms across forty-two countries. Their findings are consistent and unambiguous: AI-assisted learning environments significantly improve both engagement and academic outcomes, particularly among students with limited access to quality education.<br><br>Paragraph 2 <br>Think of a child in a remote village, sitting alone with a textbook she cannot understand, with no teacher to ask and no way forward. AI does not replace that teacher — but for that child, at that moment, it may be the only voice that answers.<br><br>Paragraph 3 <br>A 2023 study by the World Economic Forum found that students who used AI-assisted learning tools for at least thirty minutes daily improved their performance in core subjects by an average of twenty-two per cent within one academic year. The data is not ambiguous — the impact is measurable and significant.<br><br>Paragraph 4 <br>Every student learns differently. Some grasp concepts immediately, while others need the same idea explained five different ways before it settles. Traditional classrooms, built for thirty students at once, cannot always accommodate this. AI can. Not because it is smarter than a teacher, but because it is infinitely patient.<br><br>Paragraph 5 <br>Dr Priya Nair, Director of Educational Innovation at the University of Melbourne and advisor to three national governments, has stated that AI in education is not a question of whether, but of when and how. Her decade of research across diverse school systems consistently points to the same conclusion.<br><br>Paragraph 6 <br>Within a decade, AI will personalise every student's learning path based on their individual pace. Millions of students will be learning through adaptive platforms that respond in real time. By 2035, AI will have transformed how assessments are designed and delivered. By then, researchers will have been studying its global impact for over twenty years. The gap between access and opportunity will finally begin to close.",
+        "question": "Which of the following sentences uses an incorrect pair of correlative conjunctions?",
+        "options": [
+          { "text": "Neither the engagement nor the academic outcomes improved without AI assistance." },
+          { "text": "Not only did AI improve engagement, but it also improved academic outcomes." },
+          { "text": "Both the engagement and the academic outcomes improved significantly." },
+          { "text": "Either the teachers and the students benefited from AI integration." }
+        ],
+        "answer": 3
+      }
+    ]
+  },
+  {
+    "heading": "Rhetorical Appeal: Ethos, Pathos, and Logos",
+    "questions": [
+      {
+        "questionNo": 13,
+        "story": "Paragraph 1 <br>Leading researchers at MIT and Stanford, alongside UNESCO's Global Education Coalition, have studied the integration of artificial intelligence in classrooms across forty-two countries. Their findings are consistent and unambiguous: AI-assisted learning environments significantly improve both engagement and academic outcomes, particularly among students with limited access to quality education.<br><br>Paragraph 2 <br>Think of a child in a remote village, sitting alone with a textbook she cannot understand, with no teacher to ask and no way forward. AI does not replace that teacher — but for that child, at that moment, it may be the only voice that answers.<br><br>Paragraph 3 <br>A 2023 study by the World Economic Forum found that students who used AI-assisted learning tools for at least thirty minutes daily improved their performance in core subjects by an average of twenty-two per cent within one academic year. The data is not ambiguous — the impact is measurable and significant.<br><br>Paragraph 4 <br>Every student learns differently. Some grasp concepts immediately, while others need the same idea explained five different ways before it settles. Traditional classrooms, built for thirty students at once, cannot always accommodate this. AI can. Not because it is smarter than a teacher, but because it is infinitely patient.<br><br>Paragraph 5 <br>Dr Priya Nair, Director of Educational Innovation at the University of Melbourne and advisor to three national governments, has stated that AI in education is not a question of whether, but of when and how. Her decade of research across diverse school systems consistently points to the same conclusion.<br><br>Paragraph 6 <br>Within a decade, AI will personalise every student's learning path based on their individual pace. Millions of students will be learning through adaptive platforms that respond in real time. By 2035, AI will have transformed how assessments are designed and delivered. By then, researchers will have been studying its global impact for over twenty years. The gap between access and opportunity will finally begin to close.",
+        "question": "Read Paragraph 2 and identify the rhetorical appeal being used.",
+        "options": [
+          { "text": "Ethos" },
+          { "text": "Pathos" },
+          { "text": "Logos" },
+          { "text": "None of the above" }
+        ],
+        "answer": 1
+      },
+      {
+        "questionNo": 14,
+        "story": "Paragraph 1 <br>Leading researchers at MIT and Stanford, alongside UNESCO's Global Education Coalition, have studied the integration of artificial intelligence in classrooms across forty-two countries. Their findings are consistent and unambiguous: AI-assisted learning environments significantly improve both engagement and academic outcomes, particularly among students with limited access to quality education.<br><br>Paragraph 2 <br>Think of a child in a remote village, sitting alone with a textbook she cannot understand, with no teacher to ask and no way forward. AI does not replace that teacher — but for that child, at that moment, it may be the only voice that answers.<br><br>Paragraph 3 <br>A 2023 study by the World Economic Forum found that students who used AI-assisted learning tools for at least thirty minutes daily improved their performance in core subjects by an average of twenty-two per cent within one academic year. The data is not ambiguous — the impact is measurable and significant.<br><br>Paragraph 4 <br>Every student learns differently. Some grasp concepts immediately, while others need the same idea explained five different ways before it settles. Traditional classrooms, built for thirty students at once, cannot always accommodate this. AI can. Not because it is smarter than a teacher, but because it is infinitely patient.<br><br>Paragraph 5 <br>Dr Priya Nair, Director of Educational Innovation at the University of Melbourne and advisor to three national governments, has stated that AI in education is not a question of whether, but of when and how. Her decade of research across diverse school systems consistently points to the same conclusion.<br><br>Paragraph 6 <br>Within a decade, AI will personalise every student's learning path based on their individual pace. Millions of students will be learning through adaptive platforms that respond in real time. By 2035, AI will have transformed how assessments are designed and delivered. By then, researchers will have been studying its global impact for over twenty years. The gap between access and opportunity will finally begin to close.",
+        "question": "We know that Paragraph 1 uses Ethos. But how does the writer use it?",
+        "options": [
+          { "text": "By describing the personal struggles of researchers to make us sympathise with their work" },
+          { "text": "By presenting statistics about AI performance to show that the argument is evidence-based" },
+          { "text": "By naming globally recognised institutions — MIT, Stanford, and UNESCO — to transfer their authority and credibility to the claim being made" },
+          { "text": "By using confident, assertive language to make the reader feel that disagreement is impossible" }
+        ],
+        "answer": 2
+      },
+      {
+        "questionNo": 15,
+        "story": "Paragraph 1 <br>Leading researchers at MIT and Stanford, alongside UNESCO's Global Education Coalition, have studied the integration of artificial intelligence in classrooms across forty-two countries. Their findings are consistent and unambiguous: AI-assisted learning environments significantly improve both engagement and academic outcomes, particularly among students with limited access to quality education.<br><br>Paragraph 2 <br>Think of a child in a remote village, sitting alone with a textbook she cannot understand, with no teacher to ask and no way forward. AI does not replace that teacher — but for that child, at that moment, it may be the only voice that answers.<br><br>Paragraph 3 <br>A 2023 study by the World Economic Forum found that students who used AI-assisted learning tools for at least thirty minutes daily improved their performance in core subjects by an average of twenty-two per cent within one academic year. The data is not ambiguous — the impact is measurable and significant.<br><br>Paragraph 4 <br>Every student learns differently. Some grasp concepts immediately, while others need the same idea explained five different ways before it settles. Traditional classrooms, built for thirty students at once, cannot always accommodate this. AI can. Not because it is smarter than a teacher, but because it is infinitely patient.<br><br>Paragraph 5 <br>Dr Priya Nair, Director of Educational Innovation at the University of Melbourne and advisor to three national governments, has stated that AI in education is not a question of whether, but of when and how. Her decade of research across diverse school systems consistently points to the same conclusion.<br><br>Paragraph 6 <br>Within a decade, AI will personalise every student's learning path based on their individual pace. Millions of students will be learning through adaptive platforms that respond in real time. By 2035, AI will have transformed how assessments are designed and delivered. By then, researchers will have been studying its global impact for over twenty years. The gap between access and opportunity will finally begin to close.",
+        "question": "Which of the following paragraphs uses Logos?",
+        "options": [
+          { "text": "Paragraph 1" },
+          { "text": "Paragraph 2" },
+          { "text": "Paragraph 3" },
+          { "text": "Paragraph 5" }
+        ],
+        "answer": 2
+      
+    
+  }
+
+]
+
+                 
+      }
+  ]
+}
